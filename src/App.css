@@ -1,38 +1,115 @@
-.App {
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, serif;
+}
+
+.container {
+  display: grid;
+  padding: 40px 0;
+  background: linear-gradient(45deg, blue, red);
+}
+
+.head-title {
+  font-weight: 500;
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #2575fc;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.head-para {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 52px;
+  letter-spacing: -2px;
+  text-align: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.box {
+  margin-top: 40px;
+  display: grid;
+  gap: 20px;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.logo img {
+  width: 52px;
+  height: 52px;
+}
+
+.box-title {
+  font-weight: 700;
+  font-size: 20px;
+  color: #050507;
+}
+
+.box-des {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #050507;
+  max-width: 295px;
+}
+
+.btn {
+  border: none;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 32px;
+  color: #2575fc;
+  background-color: #ffffff;
+  cursor: pointer;
+  padding: 0;
+}
+
+.btn:hover {
+  text-decoration: underline;
+}
+
+.box-bottom {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.box-bottom img {
+  width: 24px;
+  height: 19.2px;
+}
+
+.boxes-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 30px;
+}
+
+@media (max-width: 992px) {
+  .boxes-container {
+    grid-template-columns: repeat(2, 1fr);
   }
-  to {
-    transform: rotate(360deg);
+}
+
+@media (max-width: 525px) {
+  .boxes-container {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    align-items: center;
+  }
+  .head-para {
+    font-size: 32px;
+    line-height: 38px;
   }
 }
